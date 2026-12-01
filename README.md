@@ -1,5 +1,5 @@
 ## Hola, soy Carola Sabatino👋
-Soy Técnica en Computación y estudiante de Ciencias de la Computación en la UBA, con un gran interés en la programación y el desarrollo de aplicaciones.
+Soy Técnica en Computación y estudiante del Profesorado Universitario en Computación en la UBA, con un gran interés en la programación y el desarrollo de aplicaciones. 
 
 ## 💻 Tecnologías
 
@@ -17,6 +17,7 @@ Soy Técnica en Computación y estudiante de Ciencias de la Computación en la U
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="35"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="35"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="35"/>
+  
 </p>
 
 ## 🛠️ Herramientas
